@@ -43,6 +43,7 @@
   var REVEAL = [
     ".post > article > h2",
     ".publications h2.bibliography",
+    ".publications h3.bibliography",
     ".publications ol.bibliography > li",
     ".cv .card",
     ".projects .card",

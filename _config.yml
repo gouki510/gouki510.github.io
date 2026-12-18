@@ -286,8 +286,8 @@ scholar:
   details_link: Details
 
   query: "@*"
-  group_by: kind
-  group_order: ascending
+  group_by: kind, year
+  group_order: ascending, descending
   sort_by: sort_order
   order: ascending
 
